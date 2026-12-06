@@ -1,4 +1,15 @@
 {
-  "apps": {},
-  "_signature": ""
+    "apps": {
+        "AMIR_APP": {
+            "app_name": "TestApk",
+            "app_secret": "cb6b49a8d993ac9146ca4cf1569b019210621cc7d80ddcec35627b7471c0bb07",
+            "under_repair": false,
+            "repair_message": "",
+            "latest_version": "1.0.0",
+            "update_url": "",
+            "update_notes": "",
+            "licenses": []
+        }
+    },
+    "_signature": "8f0f123598efbc73ac1483be3d738361f0d402e8706c887272091ffc13307e83"
 }
